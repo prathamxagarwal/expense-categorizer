@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Expense Categorizer</title>
+</head>
+<body>
+  <div class="app">
+    <h1>💸 Smart Expense Categorizer</h1>
+
+    <div class="input-card">
+      <input id="amount" type="number" placeholder="Amount (₹)">
+      <input id="description" type="text" placeholder="Description">
+      <button type="button" onclick="addExpense()">Add Expense</button>
+    </div>
+
+    <div class="summary">
+      <h3>Total Spent</h3>
+      <p>₹<span id="total">0</span></p>
+    </div>
+
+    <ul id="expenseList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
